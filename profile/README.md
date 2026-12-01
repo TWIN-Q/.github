@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/TWIN-Q/.github/main/profile/twin-q-logo.jpg" alt="TWIN-Q logo" width="200">
+<img src="https://raw.githubusercontent.com/TWIN-Q/.github/main/profile/twin-q-logo.png" alt="TWIN-Q logo" width="200">
 
 # TWIN-Q
 ### National Center for Quantum Computing · Israel
