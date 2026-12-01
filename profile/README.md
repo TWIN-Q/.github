@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/TWIN-Q/.github/main/profile/twin-q-logo.jpg" alt="TWIN-Q logo" width="200">
+
 # TWIN-Q
 ### National Center for Quantum Computing · Israel
 
@@ -11,10 +13,9 @@
 
 ## About
 
-This organization hosts open-source **Python drivers and GUIs for laboratory instruments** used in TWIN-Q quantum computing experiments.
-Each repository controls one instrument family and is self-contained, so you can install only the ones your setup needs.
+TWIN-Q is a national center for quantum computing based on atomic qubits, uniting leading Israeli research groups working on trapped ions and neutral atoms in optical tweezers. This GitHub organization hosts a shared knowledge base for TWIN-Q: code, AI tools, designs, calibration data and documentation.
 
-**Jump to:** [📊 Monitoring & logging](#-lab-monitoring--logging) · [🔦 Lasers](#-lasers--laser-locking) · [🎯 Positioning](#-positioning--piezo-control) · [📈 Oscilloscopes](#-oscilloscopes) · [〰️ Signal generation](#️-signal-generation) · [📡 Spectrum analysis](#-spectrum-analysis) · [🧰 Lab electronics](#-modular-lab-electronics)
+**Jump to:** [📊 Monitoring & logging](#-lab-monitoring--logging) · [🔦 Lasers](#-lasers--laser-locking) · [🎯 Positioning](#-positioning--piezo-control) · [📈 Signal generation & monitoring](#-signal-generation-and-monitoring) · [🧰 Lab electronics](#-modular-lab-electronics)
 
 ---
 
@@ -42,25 +43,15 @@ Each repository controls one instrument family and is self-contained, so you can
 | [**Thorlabs_MDT**](https://github.com/TWIN-Q/Thorlabs_MDT) | Thorlabs MDT693A/B, MDT694B | Library and GUI for piezo voltage controllers |
 | [**newport-8742-picomotor**](https://github.com/TWIN-Q/newport-8742-picomotor) | Newport / New Focus 8742 | Control interface for Picomotor controllers |
 
-## 📈 Oscilloscopes
+## 📈 Signal generation and monitoring
 
 | Repository | Instrument | What it does |
 |---|---|---|
-| [**keysight-dsox1200-control**](https://github.com/TWIN-Q/keysight-dsox1200-control) | Keysight InfiniiVision 1200 X (DSOX1202/1204, EDUX1052) | Driver and GUI |
-| [**tektronix-tds2024c-control**](https://github.com/TWIN-Q/tektronix-tds2024c-control) | Tektronix TDS2024C / TDS2000B | Driver and qtpy/pyqtgraph GUI over USB |
-
-## 〰️ Signal generation
-
-| Repository | Instrument | What it does |
-|---|---|---|
-| [**keysight-33600a-control**](https://github.com/TWIN-Q/keysight-33600a-control) | Keysight 33600A | Standalone control library for the waveform generator |
-| [**rigol-dg4162-control**](https://github.com/TWIN-Q/rigol-dg4162-control) | Rigol DG4000 series | Function / arbitrary waveform generator control via SCPI (pyvisa) |
-
-## 📡 Spectrum analysis
-
-| Repository | Instrument | What it does |
-|---|---|---|
-| [**rigol-dsa815-python**](https://github.com/TWIN-Q/rigol-dsa815-python) | Rigol DSA815 | Python interface for the spectrum analyzer |
+| [**keysight-33600a-control**](https://github.com/TWIN-Q/keysight-33600a-control) | Keysight 33600A waveform generator | Standalone control library |
+| [**rigol-dg4162-control**](https://github.com/TWIN-Q/rigol-dg4162-control) | Rigol DG4000 series function / arbitrary waveform generators | Control via SCPI (pyvisa) |
+| [**keysight-dsox1200-control**](https://github.com/TWIN-Q/keysight-dsox1200-control) | Keysight InfiniiVision 1200 X oscilloscopes (DSOX1202/1204, EDUX1052) | Driver and GUI |
+| [**tektronix-tds2024c-control**](https://github.com/TWIN-Q/tektronix-tds2024c-control) | Tektronix TDS2024C / TDS2000B oscilloscopes | Driver and qtpy/pyqtgraph GUI over USB |
+| [**rigol-dsa815-python**](https://github.com/TWIN-Q/rigol-dsa815-python) | Rigol DSA815 spectrum analyzer | Python interface |
 
 ## 🧰 Modular lab electronics
 
