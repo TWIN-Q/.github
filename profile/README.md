@@ -14,9 +14,17 @@
 This organization hosts open-source **Python drivers and GUIs for laboratory instruments** used in TWIN-Q quantum computing experiments.
 Each repository controls one instrument family and is self-contained, so you can install only the ones your setup needs.
 
-**Jump to:** [🔦 Lasers](#-lasers--laser-locking) · [🎯 Positioning](#-positioning--piezo-control) · [📈 Oscilloscopes](#-oscilloscopes) · [〰️ Signal generation](#️-signal-generation) · [📡 Spectrum analysis](#-spectrum-analysis) · [🧰 Lab electronics](#-modular-lab-electronics)
+**Jump to:** [📊 Monitoring & logging](#-lab-monitoring--logging) · [🔦 Lasers](#-lasers--laser-locking) · [🎯 Positioning](#-positioning--piezo-control) · [📈 Oscilloscopes](#-oscilloscopes) · [〰️ Signal generation](#️-signal-generation) · [📡 Spectrum analysis](#-spectrum-analysis) · [🧰 Lab electronics](#-modular-lab-electronics)
 
 ---
+
+## 📊 Lab monitoring & logging
+
+| Repository | Instruments | What it does |
+|---|---|---|
+| [**MoleQuLog**](https://github.com/TWIN-Q/MoleQuLog) 🔒 | Environment sensors, wavemeters, laser and TEC controllers, frequency comb, atomic clock, vacuum gauges and pumps, cryogenic temperature controllers | Stand-alone Windows app (with GUI) that reads lab instruments live and logs them to an InfluxDB server. Configured through a single `.toml` file and easy to extend with new instrument classes |
+
+<sub>🔒 Private repository, visible to organization members only.</sub>
 
 ## 🔦 Lasers & laser locking
 
