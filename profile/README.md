@@ -2,7 +2,6 @@
 
 <img src="https://raw.githubusercontent.com/TWIN-Q/.github/main/profile/twin-q-logo.png" alt="TWIN-Q logo" width="200">
 
-# TWIN-Q
 ### National Center for Quantum Computing · Israel
 
 [🌐 Website](https://centers.weizmann.ac.il/twin-q/) · [📦 All repositories](https://github.com/orgs/TWIN-Q/repositories)
