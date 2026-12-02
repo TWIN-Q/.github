@@ -70,6 +70,17 @@ pip install -r requirements.txt   # see each repo's README for exact steps
 
 Each repository has its own README with hardware connection details, examples, and (where available) a GUI launcher.
 
+## Adding your group's code
+
+TWIN-Q members can add repositories from their own group's GitHub account by **forking** them into the organization:
+
+1. **Become a member.** Ask your group head to send your GitHub username to the TWIN-Q admin, then accept the invitation you receive by email.
+2. **Fork your repository.** Open it on GitHub and click **Fork**. Under *Owner*, choose **TWIN-Q**, keep the name and click **Create fork**.
+3. **Keep it up to date.** Keep developing in your group's original repository. To bring the TWIN-Q copy up to date, open it and click **Sync fork**.
+4. **Tell the admin**, so the repository is added to this landing page.
+
+Before forking, make sure the repository has a short README and a license, and contains no passwords, tokens or other credentials.
+
 ## Contributing
 
 Issues and pull requests are welcome. Please open them in the repository for the instrument concerned.
