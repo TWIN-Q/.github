@@ -74,10 +74,10 @@ Each repository has its own README with hardware connection details, examples, a
 
 TWIN-Q members can add repositories from their own group's GitHub account by **forking** them into the organization:
 
-1. **Become a member.** Ask your group head to send your GitHub username to the TWIN-Q admin, then accept the invitation you receive by email.
+1. **Become a member.** Ask your group's TWIN-Q GitHub contact person to add you as a member.
 2. **Fork your repository.** Open it on GitHub and click **Fork**. Under *Owner*, choose **TWIN-Q**, keep the name and click **Create fork**.
 3. **Keep it up to date.** Keep developing in your group's original repository. To bring the TWIN-Q copy up to date, open it and click **Sync fork**.
-4. **Tell the admin**, so the repository is added to this landing page.
+4. **Update this landing page** with the new repository's information.
 
 Before forking, make sure the repository has a short README and a license, and contains no passwords, tokens or other credentials.
 
